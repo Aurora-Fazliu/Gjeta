@@ -1,6 +1,6 @@
 package Business.raportimi;
 
-import business.perbashket.Banori;
+import Business.perbashket.Banori;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
